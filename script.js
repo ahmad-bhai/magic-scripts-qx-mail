@@ -74,7 +74,7 @@ function SETITEM(cid) {
     font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
 ">
 
-    <img src="https://magic-scripts-qx-mail.vercel.app/quotex.svg"
+    <img src="https://ms-qx-mail.vercel.app/quotex.svg"
         style="width:70px;height:70px;display:block;margin:0 auto 15px;">
 
     <div style="
