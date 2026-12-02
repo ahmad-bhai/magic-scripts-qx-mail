@@ -396,6 +396,27 @@
         }
     }
 
+    function applyMobileBoxScale(boxEl) {
+        if (!boxEl) return;
+        const viewportW = window.innerWidth || document.documentElement.clientWidth || 440;
+        if (viewportW < 440) {
+            const scaleRatio = viewportW / 440;
+            boxEl.style.width = "440px";
+            boxEl.style.maxWidth = "none";
+            boxEl.style.transformOrigin = "top left";
+            boxEl.style.transform = `scale(${scaleRatio})`;
+            document.documentElement.style.overflowX = "hidden";
+            document.body.style.overflowX = "hidden";
+        } else {
+            boxEl.style.width = "440px";
+            boxEl.style.maxWidth = "none";
+            boxEl.style.transformOrigin = "top left";
+            boxEl.style.transform = "scale(1)";
+            document.documentElement.style.overflowX = "";
+            document.body.style.overflowX = "";
+        }
+    }
+
     function openUnlockedDialog() {
         var selectDialog = document.createElement("dialog");
         document.body.appendChild(selectDialog);
@@ -483,6 +504,11 @@
             if (boxEl) {
                 boxEl.style.display = "block";
                 boxEl.contentEditable = true;
+                applyMobileBoxScale(boxEl);
+                if (!boxEl._msResizeBound) {
+                    boxEl._msResizeBound = true;
+                    window.addEventListener("resize", () => applyMobileBoxScale(boxEl));
+                }
             }
             if (btnEl) btnEl.style.display = "flex";
             if (batInpEl) batInpEl.style.display = "block";
@@ -495,11 +521,16 @@
                 btnEl.addEventListener("click", () => {
                     document.body.contentEditable = false;
                     if (typeof html2canvas === "function" && boxEl) {
+                        const prevTransform = boxEl.style.transform;
+                        boxEl.style.transform = "scale(1)";
                         html2canvas(boxEl).then(canvas => {
                             let a = document.createElement("a");
                             a.download = `SS-${Date.now()}.png`;
                             a.href = canvas.toDataURL("image/png");
                             a.click();
+                        }).finally(() => {
+                            boxEl.style.transform = prevTransform;
+                            applyMobileBoxScale(boxEl);
                         });
                     }
                 });
