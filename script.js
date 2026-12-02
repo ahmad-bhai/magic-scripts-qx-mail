@@ -441,7 +441,7 @@
                             <input id="usdt" class="ms-choice-radio" type="radio" name="pay" value="usdt">
                         </label>
                     </div>
-                    <button type="button" class="ms-run-btn runcode_btn">RUN CODE</button>
+                    <button type="button" class="ms-run-btn runcode_btn">RUN MAGIC 🪄</button>
                     <a href="https://t.me/Magic_Scripts" target="_blank" rel="noopener noreferrer" class="ms-tg-btn">
                         🚀 Telegram @Magic_Scripts
                     </a>
