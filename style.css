@@ -20,9 +20,10 @@ html {
 #box {
     position: relative;
     width: 440px;
-    max-width: 100vw;
+    max-width: none;
     display: none;
     overflow: hidden;
+    transform-origin: top left;
 }
 
 #box > img {
@@ -129,7 +130,7 @@ html {
 }
 
 .btn {
-    position: absolute;
+    position: fixed;
     top: 24px;
     left: 50%;
     transform: translateX(-50%);
@@ -153,7 +154,7 @@ html {
 }
 
 .btn:hover {
-    background: #C54FDA;
+    background: #0C7AFA;
     border-color: rgba(0, 0, 0, 0.1);
     transform: translateX(-50%) translateY(-4px);
     box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
@@ -177,20 +178,20 @@ html {
 }
 
 .bat_inp {
-    position: absolute;
+    position: fixed;
     top: 50px;
-    left: 265px;
-    width: 50px;
+    right: 16px;
+    width: 54px;
     outline: none;
     display: none;
     z-index: 10;
 }
 
 .bat_label {
-    position: absolute;
-    top: 50px;
-    left: 120px;
-    font-size: 14px;
+    position: fixed;
+    top: 52px;
+    right: 78px;
+    font-size: 13px;
     font-weight: bold;
     color: crimson;
     display: none;
