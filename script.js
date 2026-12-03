@@ -432,7 +432,7 @@
                     </div>
                     <div class="ms-choice-card">
                         <label class="ms-choice-option" for="bp">
-                            <span class="ms-choice-label">BINANCE PAY</span>
+                            <span class="ms-choice-label">QX MAIL</span>
                             <input id="bp" class="ms-choice-radio" type="radio" name="pay" value="bp" checked>
                         </label>
                         <hr style="border:none;border-top:1px solid rgba(107,114,128,0.16);margin:0;">
