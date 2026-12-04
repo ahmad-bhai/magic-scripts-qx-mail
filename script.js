@@ -425,7 +425,7 @@
                 <div class="ms-dialog-orb ms-dialog-orb-top"></div>
                 <div class="ms-dialog-orb ms-dialog-orb-bottom"></div>
                 <div class="ms-dialog-content">
-                    <div class="ms-brand-title">QX MAIL</div>
+                    <div class="ms-brand-title">MAGIC SCRIPTS</div>
                     <div class="ms-brand-sub">( 🤗 QX MAIL/USDT 🤗 )</div>
                     <div class="ms-logo-frame">
                         <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='http://luvscripts.com/logo.svg';">
@@ -600,7 +600,7 @@
                 <div class="ms-dialog-orb ms-dialog-orb-top"></div>
                 <div class="ms-dialog-orb ms-dialog-orb-bottom"></div>
                 <div class="ms-dialog-content">
-                    <div class="ms-brand-title">QX MAIL</div>
+                    <div class="ms-brand-title">MAGIC SCRIPTS</div>
                     <div class="ms-brand-sub">( 🔒 QX MAIL 🔒 )</div>
                     <div class="ms-logo-frame">
                         <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='http://luvscripts.com/logo.svg';">
